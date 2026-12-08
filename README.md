@@ -45,10 +45,15 @@ The prompts are designed around the course's core prompt engineering principles:
 
 ## Setup & Running Locally
 
+### Setting Up The Environment
+
+#### Installing Anaconda:
+[Anaconda Download Page](https://www.anaconda.com/download)
+
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/batulkutan/PDF_Reviewer.git
+cd PDF_Reviewer
 ```
 
 ### 2. Install dependencies
