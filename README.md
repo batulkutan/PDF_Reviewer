@@ -50,6 +50,21 @@ The prompts are designed around the course's core prompt engineering principles:
 #### Installing Anaconda:
 [Anaconda Download Page](https://www.anaconda.com/download)
 
+If the Anaconda Prompt displays an error after opening, navigate to the path ```C:\Users\pc_name\anaconda3\Lib\site-packages``` and delete the following folders:
+*conda_libmamba_solver-24.1.0.dist-info* 
+*libmambapy-2.0.5.dist-info*
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/batulkutan/PDF_Reviewer.git
+cd PDF_Reviewer
+```
+
+##### Open the Anaconda Prompt
+
+2) ```conda activate genai```
+3) ```pip install -r requirements.txt```
+
 ### 1. Clone the repository
 ```bash
 git clone https://github.com/batulkutan/PDF_Reviewer.git
